@@ -1,12 +1,444 @@
 {
-  "generated_at": "2026-12-04T03:00:30Z",
-  "anno_accademico": "2026",
-  "corso": "IN0508",
+  "generated_at": "2026-12-05T10:27:39Z",
+  "anno_accademico": "2026/2027",
+  "corso": "INGEGNERIA INFORMATICA (Laurea)",
   "anni_corso": [
     "Anno 3",
     "Anno 3"
   ],
   "week_start": "14-12-2026",
   "week_end": "20-12-2026",
-  "lessons": []
+  "lessons": [
+    {
+      "day": "14-12-2026",
+      "day_label": "Lunedì 14/12",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "FONDAMENTI DI TELECOMUNICAZIONI (B)",
+      "subject_short": "EC958147",
+      "teacher": "GUGLIELMI ANNA VALERIA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#3b82f6",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "14-12-2026",
+      "day_label": "Lunedì 14/12",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "FONDAMENTI DI ELETTRONICA (B)",
+      "subject_short": "EC957968",
+      "teacher": "MENEGHESSO GAUDENZIO, ROSSETTO ISABELLA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ef4444",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "14-12-2026",
+      "day_label": "Lunedì 14/12",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "BASI DI DATI (A)",
+      "subject_short": "EC957939",
+      "teacher": "DI NUNZIO GIORGIO MARIA, FERRO NICOLA, MARCHESIN STEFANO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#10b981",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "14-12-2026",
+      "day_label": "Lunedì 14/12",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "CONCURRENT AND REAL TIME PROGRAMMING",
+      "subject_short": "EC957955",
+      "teacher": "MANDUCHI GABRIELE, RIGONI GAROLA ANDREA",
+      "room": "De [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#8b5cf6",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "14-12-2026",
+      "day_label": "Lunedì 14/12",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "BASI DI DATI (B)",
+      "subject_short": "EC957945",
+      "teacher": "FERRO NICOLA, MARCHESIN STEFANO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f59e0b",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "15-12-2026",
+      "day_label": "Martedì 15/12",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "FONDAMENTI DI TELECOMUNICAZIONI (A)",
+      "subject_short": "EC958146",
+      "teacher": "CORVAJA ROBERTO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ec4899",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "15-12-2026",
+      "day_label": "Martedì 15/12",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "FONDAMENTI DI ELETTRONICA (A)",
+      "subject_short": "EC957967",
+      "teacher": "CESTER ANDREA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#14b8a6",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "15-12-2026",
+      "day_label": "Martedì 15/12",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "CONCURRENT AND REAL TIME PROGRAMMING",
+      "subject_short": "EC957955",
+      "teacher": "MANDUCHI GABRIELE, RIGONI GAROLA ANDREA",
+      "room": "Le [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#8b5cf6",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "15-12-2026",
+      "day_label": "Martedì 15/12",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "MODELLI E SOFTWARE PER L'OTTIMIZZAZIONE DISCRETA",
+      "subject_short": "EC958257",
+      "teacher": "SALVAGNIN DOMENICO",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#6366f1",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "15-12-2026",
+      "day_label": "Martedì 15/12",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "BASI DI DATI (A)",
+      "subject_short": "EC957939",
+      "teacher": "DI NUNZIO GIORGIO MARIA, FERRO NICOLA, MARCHESIN STEFANO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#10b981",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "16-12-2026",
+      "day_label": "Mercoledì 16/12",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "FONDAMENTI DI ELETTRONICA (B)",
+      "subject_short": "EC957968",
+      "teacher": "MENEGHESSO GAUDENZIO, ROSSETTO ISABELLA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ef4444",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "16-12-2026",
+      "day_label": "Mercoledì 16/12",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "BASI DI DATI (B)",
+      "subject_short": "EC957945",
+      "teacher": "FERRO NICOLA, MARCHESIN STEFANO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f59e0b",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "16-12-2026",
+      "day_label": "Mercoledì 16/12",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "FONDAMENTI DI ELETTRONICA (A)",
+      "subject_short": "EC957967",
+      "teacher": "CESTER ANDREA",
+      "room": "Le [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#14b8a6",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "16-12-2026",
+      "day_label": "Mercoledì 16/12",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "FONDAMENTI DI TELECOMUNICAZIONI (A)",
+      "subject_short": "EC958146",
+      "teacher": "CORVAJA ROBERTO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ec4899",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "16-12-2026",
+      "day_label": "Mercoledì 16/12",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "BASI DI DATI (A)",
+      "subject_short": "EC957939",
+      "teacher": "DI NUNZIO GIORGIO MARIA, FERRO NICOLA, MARCHESIN STEFANO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#10b981",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "17-12-2026",
+      "day_label": "Giovedì 17/12",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "FONDAMENTI DI TELECOMUNICAZIONI (B)",
+      "subject_short": "EC958147",
+      "teacher": "GUGLIELMI ANNA VALERIA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#3b82f6",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "17-12-2026",
+      "day_label": "Giovedì 17/12",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "FONDAMENTI DI ELETTRONICA (B)",
+      "subject_short": "EC957968",
+      "teacher": "MENEGHESSO GAUDENZIO, ROSSETTO ISABELLA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ef4444",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "17-12-2026",
+      "day_label": "Giovedì 17/12",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "BASI DI DATI (B)",
+      "subject_short": "EC957945",
+      "teacher": "FERRO NICOLA, MARCHESIN STEFANO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f59e0b",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "17-12-2026",
+      "day_label": "Giovedì 17/12",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "FONDAMENTI DI ELETTRONICA (A)",
+      "subject_short": "EC957967",
+      "teacher": "CESTER ANDREA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#14b8a6",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "17-12-2026",
+      "day_label": "Giovedì 17/12",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "PROJECT MANAGEMENT",
+      "subject_short": "EC958263",
+      "teacher": "MELLEA ANTONIO",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f43f5e",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "18-12-2026",
+      "day_label": "Venerdì 18/12",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "FONDAMENTI DI TELECOMUNICAZIONI (A)",
+      "subject_short": "EC958146",
+      "teacher": "CORVAJA ROBERTO",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ec4899",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "18-12-2026",
+      "day_label": "Venerdì 18/12",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "FONDAMENTI DI ELETTRONICA (A)",
+      "subject_short": "EC957967",
+      "teacher": "CESTER ANDREA",
+      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#14b8a6",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "18-12-2026",
+      "day_label": "Venerdì 18/12",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "FONDAMENTI DI TELECOMUNICAZIONI (B)",
+      "subject_short": "EC958147",
+      "teacher": "GUGLIELMI ANNA VALERIA",
+      "room": "Ve [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#3b82f6",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "18-12-2026",
+      "day_label": "Venerdì 18/12",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "MODELLI E SOFTWARE PER L'OTTIMIZZAZIONE DISCRETA",
+      "subject_short": "EC958257",
+      "teacher": "SALVAGNIN DOMENICO",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#6366f1",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "18-12-2026",
+      "day_label": "Venerdì 18/12",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "PROJECT MANAGEMENT",
+      "subject_short": "EC958263",
+      "teacher": "MELLEA ANTONIO",
+      "room": "Ee [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f43f5e",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))",
+      "is_cancelled": false
+    }
+  ]
 }

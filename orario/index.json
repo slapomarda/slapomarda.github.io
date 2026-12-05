@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T03:00:35Z",
-  "anno_accademico": "2026",
-  "corso": "IN0508",
+  "generated_at": "2026-12-05T10:27:53Z",
+  "anno_accademico": "2026/2027",
+  "corso": "INGEGNERIA INFORMATICA (Laurea)",
   "anni_corso": [
     "Anno 3",
     "Anno 3"
@@ -13,28 +13,28 @@
       "file": "weeks/2026-11-30.json",
       "week_start": "30-11-2026",
       "week_end": "06-12-2026",
-      "n_lessons": 0
+      "n_lessons": 24
     },
     {
       "key": "2026-12-07",
       "file": "weeks/2026-12-07.json",
       "week_start": "07-12-2026",
       "week_end": "13-12-2026",
-      "n_lessons": 0
+      "n_lessons": 20
     },
     {
       "key": "2026-12-14",
       "file": "weeks/2026-12-14.json",
       "week_start": "14-12-2026",
       "week_end": "20-12-2026",
-      "n_lessons": 0
+      "n_lessons": 25
     },
     {
       "key": "2026-12-21",
       "file": "weeks/2026-12-21.json",
       "week_start": "21-12-2026",
       "week_end": "27-12-2026",
-      "n_lessons": 0
+      "n_lessons": 14
     },
     {
       "key": "2026-12-28",
@@ -48,14 +48,14 @@
       "file": "weeks/2027-01-04.json",
       "week_start": "04-01-2027",
       "week_end": "10-01-2027",
-      "n_lessons": 0
+      "n_lessons": 10
     },
     {
       "key": "2027-01-11",
       "file": "weeks/2027-01-11.json",
       "week_start": "11-01-2027",
       "week_end": "17-01-2027",
-      "n_lessons": 0
+      "n_lessons": 24
     },
     {
       "key": "2027-01-18",
