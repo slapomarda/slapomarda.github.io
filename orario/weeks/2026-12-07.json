@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:00:33Z",
+  "generated_at": "2026-12-09T14:35:38Z",
   "anno_accademico": "2026/2027",
   "corso": "INGEGNERIA INFORMATICA (Laurea)",
   "anni_corso": [
@@ -222,14 +222,14 @@
       "subject": "BASI DI DATI (B)",
       "subject_short": "EC957945",
       "teacher": "FERRO NICOLA, MARCHESIN STEFANO",
-      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Lezione online",
       "color": "#f59e0b",
       "note": "",
       "canali": [
         "Canale 2"
       ],
       "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))",
-      "is_cancelled": true
+      "is_cancelled": false
     },
     {
       "day": "10-12-2026",
