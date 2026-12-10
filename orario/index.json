@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:41:10Z",
+  "generated_at": "2026-12-10T18:52:21Z",
   "anno_accademico": "2026/2027",
   "corso": "INGEGNERIA INFORMATICA (Laurea)",
   "anni_corso": [
@@ -27,7 +27,7 @@
       "file": "weeks/2026-12-21.json",
       "week_start": "21-12-2026",
       "week_end": "27-12-2026",
-      "n_lessons": 14
+      "n_lessons": 15
     },
     {
       "key": "2026-12-28",
