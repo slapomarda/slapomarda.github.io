@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:08:33Z",
+  "generated_at": "2026-12-15T21:28:32Z",
   "anno_accademico": "2026/2027",
   "corso": "INGEGNERIA INFORMATICA (Laurea)",
   "anni_corso": [
@@ -155,7 +155,7 @@
       "subject": "MODELLI E SOFTWARE PER L'OTTIMIZZAZIONE DISCRETA",
       "subject_short": "EC958257",
       "teacher": "SALVAGNIN DOMENICO",
-      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Ie [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#6366f1",
       "note": "",
       "canali": [
@@ -173,7 +173,7 @@
       "subject": "BASI DI DATI (A)",
       "subject_short": "EC957939",
       "teacher": "DI NUNZIO GIORGIO MARIA, FERRO NICOLA, MARCHESIN STEFANO",
-      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Da [COMPLESSO DI INGEGNERIA DELL'INFORMAZIONE]",
       "color": "#10b981",
       "note": "",
       "canali": [
@@ -241,7 +241,7 @@
       "subject": "FONDAMENTI DI TELECOMUNICAZIONI (A)",
       "subject_short": "EC958146",
       "teacher": "CORVAJA ROBERTO",
-      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Ee [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#ec4899",
       "note": "",
       "canali": [
@@ -309,7 +309,7 @@
       "subject": "BASI DI DATI (B)",
       "subject_short": "EC957945",
       "teacher": "FERRO NICOLA, MARCHESIN STEFANO",
-      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Fe [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#f59e0b",
       "note": "",
       "canali": [
@@ -361,7 +361,7 @@
       "subject": "FONDAMENTI DI TELECOMUNICAZIONI (A)",
       "subject_short": "EC958146",
       "teacher": "CORVAJA ROBERTO",
-      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Me [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#ec4899",
       "note": "",
       "canali": [
@@ -412,7 +412,7 @@
       "subject": "MODELLI E SOFTWARE PER L'OTTIMIZZAZIONE DISCRETA",
       "subject_short": "EC958257",
       "teacher": "SALVAGNIN DOMENICO",
-      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "De [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#6366f1",
       "note": "",
       "canali": [
