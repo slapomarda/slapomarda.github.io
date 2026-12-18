@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:16:36Z",
+  "generated_at": "2026-12-18T07:57:21Z",
   "anno_accademico": "2026/2027",
   "corso": "INGEGNERIA INFORMATICA (Laurea)",
   "anni_corso": [
@@ -86,7 +86,7 @@
       "subject": "BASI DI DATI (B)",
       "subject_short": "EC957945",
       "teacher": "FERRO NICOLA, MARCHESIN STEFANO",
-      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Ne [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#f59e0b",
       "note": "",
       "canali": [
@@ -172,7 +172,7 @@
       "subject": "MODELLI E SOFTWARE PER L'OTTIMIZZAZIONE DISCRETA",
       "subject_short": "EC958257",
       "teacher": "SALVAGNIN DOMENICO",
-      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Ie [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#6366f1",
       "note": "",
       "canali": [
@@ -258,7 +258,7 @@
       "subject": "BASI DI DATI (A)",
       "subject_short": "EC957939",
       "teacher": "DI NUNZIO GIORGIO MARIA, FERRO NICOLA, MARCHESIN STEFANO",
-      "room": "Ke [POLO DIDATTICO DI VIA GRADENIGO]",
+      "room": "Oe [POLO DIDATTICO DI VIA GRADENIGO]",
       "color": "#10b981",
       "note": "",
       "canali": [
