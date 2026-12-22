@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:41:10Z",
+  "generated_at": "2026-12-22T08:41:27Z",
   "anno_accademico": "2026/2027",
   "corso": "INGEGNERIA INFORMATICA (Laurea)",
   "anni_corso": [
@@ -8,5 +8,500 @@
   ],
   "week_start": "22-02-2027",
   "week_end": "28-02-2027",
-  "lessons": []
+  "lessons": [
+    {
+      "day": "22-02-2027",
+      "day_label": "Lunedì 22/02",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "SAPERI DI GENERE ED ETICA NELL'INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC958287",
+      "teacher": "BADALONI SILVANA, RODA' ANTONIO",
+      "room": "Ce [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#3b82f6",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "22-02-2027",
+      "day_label": "Lunedì 22/02",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "INTRODUCTION TO ROBOTICS",
+      "subject_short": "EC958243",
+      "teacher": "TONIN LUCA",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ef4444",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "22-02-2027",
+      "day_label": "Lunedì 22/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "ELEMENTI DI INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC957966",
+      "teacher": "BERALDO GLORIA, Pini Maria Silvia",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#10b981",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "22-02-2027",
+      "day_label": "Lunedì 22/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC958148",
+      "teacher": "BERALDO GLORIA, Pini Maria Silvia",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#8b5cf6",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "22-02-2027",
+      "day_label": "Lunedì 22/02",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "INTRODUCTION TO MACHINE LEARNING",
+      "subject_short": "EC958242",
+      "teacher": "SANTORO DIEGO",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f59e0b",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "23-02-2027",
+      "day_label": "Martedì 23/02",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "ELEMENTI DI BIOINFORMATICA",
+      "subject_short": "EC957964",
+      "teacher": "COLLESEI ANTONIO, PIZZI CINZIA",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ec4899",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "23-02-2027",
+      "day_label": "Martedì 23/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "RETI DI CALCOLATORI (B)",
+      "subject_short": "EC958280",
+      "teacher": "BALDONI SARA, BOTTI FEDERICO",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#14b8a6",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "23-02-2027",
+      "day_label": "Martedì 23/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "RETI DI CALCOLATORI (A)",
+      "subject_short": "EC958267",
+      "teacher": "CAGNAZZO MARCO, ZINGIRIAN NICOLA",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#6366f1",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "23-02-2027",
+      "day_label": "Martedì 23/02",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "ECONOMIA E ORGANIZZAZIONE AZIENDALE",
+      "subject_short": "EC957960",
+      "teacher": "BETTO FRIDA, FERRATI FRANCESCO",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f43f5e",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "ALGORITMI PER L' INGEGNERIA (B)",
+      "subject_short": "EC957905",
+      "teacher": "BILARDI GIANFRANCO",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#0ea5e9",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "ALGORITMI PER L' INGEGNERIA (A)",
+      "subject_short": "EC957539",
+      "teacher": "PUCCI GEPPINO",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#84cc16",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "ELEMENTI DI BIOINFORMATICA",
+      "subject_short": "EC957964",
+      "teacher": "COLLESEI ANTONIO, PIZZI CINZIA",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#ec4899",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "ELEMENTI DI INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC957966",
+      "teacher": "BERALDO GLORIA, Pini Maria Silvia",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#10b981",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC958148",
+      "teacher": "BERALDO GLORIA, Pini Maria Silvia",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#8b5cf6",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "RETI DI CALCOLATORI (B)",
+      "subject_short": "EC958280",
+      "teacher": "BALDONI SARA, BOTTI FEDERICO",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#14b8a6",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "RETI DI CALCOLATORI (A)",
+      "subject_short": "EC958267",
+      "teacher": "CAGNAZZO MARCO, ZINGIRIAN NICOLA",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#6366f1",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "24-02-2027",
+      "day_label": "Mercoledì 24/02",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "INTRODUCTION TO MACHINE LEARNING",
+      "subject_short": "EC958242",
+      "teacher": "SANTORO DIEGO",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f59e0b",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "APPLICAZIONI WEB",
+      "subject_short": "EC957912",
+      "teacher": "FERRO NICOLA",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#a855f7",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "ELEMENTI DI INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC957966",
+      "teacher": "BERALDO GLORIA, Pini Maria Silvia",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#10b981",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC958148",
+      "teacher": "BERALDO GLORIA, Pini Maria Silvia",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#8b5cf6",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "RETI DI CALCOLATORI (B)",
+      "subject_short": "EC958280",
+      "teacher": "BALDONI SARA, BOTTI FEDERICO",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#14b8a6",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "RETI DI CALCOLATORI (A)",
+      "subject_short": "EC958267",
+      "teacher": "CAGNAZZO MARCO, ZINGIRIAN NICOLA",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#6366f1",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "ALGORITMI PER L' INGEGNERIA (B)",
+      "subject_short": "EC957905",
+      "teacher": "BILARDI GIANFRANCO",
+      "room": "Be [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#0ea5e9",
+      "note": "",
+      "canali": [
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "ALGORITMI PER L' INGEGNERIA (A)",
+      "subject_short": "EC957539",
+      "teacher": "PUCCI GEPPINO",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#84cc16",
+      "note": "",
+      "canali": [
+        "Canale 1"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "25-02-2027",
+      "day_label": "Giovedì 25/02",
+      "start": "16:30",
+      "end": "18:30",
+      "subject": "ECONOMIA E ORGANIZZAZIONE AZIENDALE",
+      "subject_short": "EC957960",
+      "teacher": "BETTO FRIDA, FERRATI FRANCESCO",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#f43f5e",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "26-02-2027",
+      "day_label": "Venerdì 26/02",
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "APPLICAZIONI WEB",
+      "subject_short": "EC957912",
+      "teacher": "FERRO NICOLA",
+      "room": "Ae [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#a855f7",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "26-02-2027",
+      "day_label": "Venerdì 26/02",
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "INTRODUCTION TO ROBOTICS",
+      "subject_short": "EC958243",
+      "teacher": "TONIN LUCA",
+      "room": "Da [COMPLESSO DI INGEGNERIA DELL'INFORMAZIONE]",
+      "color": "#ef4444",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    },
+    {
+      "day": "26-02-2027",
+      "day_label": "Venerdì 26/02",
+      "start": "14:30",
+      "end": "16:30",
+      "subject": "SAPERI DI GENERE ED ETICA NELL'INTELLIGENZA ARTIFICIALE",
+      "subject_short": "EC958287",
+      "teacher": "BADALONI SILVANA, RODA' ANTONIO",
+      "room": "Ce [POLO DIDATTICO DI VIA GRADENIGO]",
+      "color": "#3b82f6",
+      "note": "",
+      "canali": [
+        "Canale 1",
+        "Canale 2"
+      ],
+      "curriculum": "INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - APPLICATIVO ((canale 1))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 2))<hr style='border-top:1px solid #c6c6c6'>INGEGNERIA INFORMATICA [IN0508] Laurea - 3 - GENERALE ((canale 1))",
+      "is_cancelled": false
+    }
+  ]
 }
